@@ -1,0 +1,96 @@
+{
+  "mode": "mock",
+  "platforms": {
+    "youtube": {
+      "followers": 128000,
+      "views": 4200000,
+      "engagement": 7.2,
+      "engagementRate": 5.1,
+      "impressions": 1800000,
+      "postCount": 64,
+      "trend": [2200, 2400, 2300, 2500, 2800, 3000, 3200],
+      "delta": 8.4,
+      "mode": "mock"
+    },
+    "instagram": {
+      "followers": 84000,
+      "views": 1900000,
+      "engagement": 8.1,
+      "engagementRate": 6.4,
+      "impressions": 1200000,
+      "postCount": 124,
+      "trend": [1200, 1500, 1400, 1650, 1720, 1810, 1940],
+      "delta": 5.8,
+      "mode": "mock"
+    },
+    "facebook": {
+      "followers": 19000,
+      "views": 640000,
+      "engagement": 4.3,
+      "engagementRate": 3.2,
+      "impressions": 490000,
+      "postCount": 41,
+      "trend": [210, 220, 215, 230, 240, 250, 255],
+      "delta": 1.9,
+      "mode": "mock"
+    },
+    "twitter": {
+      "followers": 12000,
+      "views": 880000,
+      "engagement": 6.8,
+      "engagementRate": 4.8,
+      "impressions": 710000,
+      "postCount": 87,
+      "trend": [560, 580, 600, 620, 640, 700, 760],
+      "delta": 6.1,
+      "mode": "mock"
+    }
+  },
+  "recentContent": [
+    {
+      "platform": "youtube",
+      "title": "7 AI Growth Tactics That Still Work",
+      "thumbnail": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=400&q=80",
+      "views": 58000,
+      "likes": 4200,
+      "publishedAt": "2026-04-06T10:00:00.000Z"
+    },
+    {
+      "platform": "instagram",
+      "title": "Carousel: 5 creator habits for consistency",
+      "thumbnail": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=80",
+      "views": 22000,
+      "likes": 1700,
+      "publishedAt": "2026-04-05T14:30:00.000Z"
+    },
+    {
+      "platform": "twitter",
+      "title": "Thread: What creators misunderstand about reach",
+      "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80",
+      "views": 14000,
+      "likes": 980,
+      "publishedAt": "2026-04-04T08:10:00.000Z"
+    },
+    {
+      "platform": "facebook",
+      "title": "Community post: April content roadmap",
+      "thumbnail": "https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=400&q=80",
+      "views": 6100,
+      "likes": 410,
+      "publishedAt": "2026-04-03T11:15:00.000Z"
+    },
+    {
+      "platform": "youtube",
+      "title": "Shorts: 3 caption formulas for more saves",
+      "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80",
+      "views": 31000,
+      "likes": 2400,
+      "publishedAt": "2026-04-02T17:45:00.000Z"
+    }
+  ],
+  "aiTips": [
+    "Double down on short-form educational clips in the early evening window.",
+    "Turn your highest-saving Instagram carousels into Twitter threads this week.",
+    "Your YouTube audience responds best to tactical titles with a clear promised outcome."
+  ]
+}

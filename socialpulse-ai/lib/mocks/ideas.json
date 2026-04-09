@@ -1,0 +1,34 @@
+{
+  "ideas": [
+    {
+      "platform": "youtube",
+      "format": "Video",
+      "title": "How I plan a full week of creator content in 60 minutes",
+      "hook": "I stopped wasting half my week on content planning once I switched to this system.",
+      "description": "Break down your repeatable planning workflow and show the exact tools you use. End with a checklist viewers can copy for their own system.",
+      "niche": "Tech",
+      "saved": true,
+      "used": false
+    },
+    {
+      "platform": "instagram",
+      "format": "Reel",
+      "title": "3 mistakes killing your reach this month",
+      "hook": "If your reach is falling, one of these mistakes is probably the reason.",
+      "description": "Use quick cuts to explain three common content errors creators make. Close with one practical fix viewers can implement immediately.",
+      "niche": "Tech",
+      "saved": false,
+      "used": false
+    },
+    {
+      "platform": "twitter",
+      "format": "Thread",
+      "title": "7 lessons from analyzing my top 20 posts",
+      "hook": "I reviewed my best-performing posts and found seven patterns worth stealing.",
+      "description": "Turn your own performance data into a lesson-driven thread. Make each point short, tactical, and backed by one specific example.",
+      "niche": "Gaming",
+      "saved": true,
+      "used": true
+    }
+  ]
+}
